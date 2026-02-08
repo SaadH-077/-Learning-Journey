@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Learning Journey | Alia &amp; Sahar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo"><i class="fas fa-rocket"></i><span>Learning Journey</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#modules">Modules</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#tools">AI Tools</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge"><i class="fas fa-graduation-cap"></i><span>A Complete Learning Journey</span></div>
+            <h1 class="hero-title">From <span class="gradient-text">Office Basics</span> to <span class="gradient-text">Artificial Intelligence</span></h1>
+            <p class="hero-subtitle">A comprehensive archive of everything Alia &amp; Sahar have learned — from Microsoft Office and Python programming to Computer Vision, NLP, Deep Learning, RAG systems, SQL databases, cloud platforms, and the cutting edge of AI.</p>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-number" data-target="10">0</span><span class="stat-label">Modules</span></div>
+                <div class="stat"><span class="stat-number" data-target="60">0</span><span class="stat-label">Classes</span></div>
+                <div class="stat"><span class="stat-number" data-target="60">0</span><span class="stat-label">Hours</span></div>
+                <div class="stat"><span class="stat-number" data-target="9">0</span><span class="stat-label">Quizzes Passed</span></div>
+            </div>
+            <a href="#modules" class="hero-cta"><span>Explore the Journey</span><i class="fas fa-arrow-down"></i></a>
+        </div>
+        <div class="scroll-indicator"><div class="mouse"><div class="wheel"></div></div></div>
+    </section>
+
+    <!-- Search & Filters -->
+    <section class="search-section" id="search">
+        <div class="container">
+            <div class="search-wrapper">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search topics, tools, or concepts... (press / to focus)" autocomplete="off">
+                <button class="search-clear" id="searchClear"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="filter-tags" id="filterTags">
+                <button class="filter-tag active" data-filter="all">All</button>
+                <button class="filter-tag" data-filter="office">Office Suite</button>
+                <button class="filter-tag" data-filter="python">Python</button>
+                <button class="filter-tag" data-filter="cv">Computer Vision</button>
+                <button class="filter-tag" data-filter="ai-ml">AI &amp; ML</button>
+                <button class="filter-tag" data-filter="rag">RAG &amp; LLMs</button>
+                <button class="filter-tag" data-filter="nlp">NLP</button>
+                <button class="filter-tag" data-filter="dl">Deep Learning</button>
+                <button class="filter-tag" data-filter="tools-platforms">Tools &amp; Platforms</button>
+                <button class="filter-tag" data-filter="latest-ai">Latest in AI</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modules -->
+    <section class="modules-section" id="modules">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Covered</span>
+                <h2 class="section-title">Learning Modules</h2>
+                <p class="section-desc">Click any module to drill down into every topic we covered</p>
+            </div>
+            <div class="modules-grid" id="modulesGrid">
+
+                <!-- Module 1 -->
+                <div class="module-card" data-category="office" data-module="1" data-keywords="excel word powerpoint teams onenote microsoft office spreadsheet formulas functions worksheets documents tables charts presentations slides transitions animations calendar chat notes collaboration">
+                    <div class="card-icon" style="--accent:#0078D4"><i class="fab fa-microsoft"></i></div>
+                    <div class="card-number">01</div>
+                    <h3 class="card-title">Microsoft Office Suite</h3>
+                    <p class="card-desc">Excel, Word, PowerPoint, Teams &amp; OneNote — the digital productivity foundation.</p>
+                    <div class="card-tags"><span>Excel</span><span>Word</span><span>PowerPoint</span><span>Teams</span><span>OneNote</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Module 2 -->
+                <div class="module-card" data-category="python" data-module="2" data-keywords="python installation data types variables lists sets dictionaries tuples indexing functions loops classes exception handling file handling programming basics oop object oriented">
+                    <div class="card-icon" style="--accent:#3776AB"><i class="fab fa-python"></i></div>
+                    <div class="card-number">02</div>
+                    <h3 class="card-title">Python Fundamentals</h3>
+                    <p class="card-desc">Core programming concepts — data structures, functions, OOP &amp; file handling.</p>
+                    <div class="card-tags"><span>Data Types</span><span>Functions</span><span>OOP</span><span>File I/O</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Module 3 -->
+                <div class="module-card" data-category="python" data-module="3" data-keywords="python modular programming advanced functions game development turtle graphics tkinter pygame graphics game sprites events gui widgets">
+                    <div class="card-icon" style="--accent:#FFD43B"><i class="fas fa-gamepad"></i></div>
+                    <div class="card-number">03</div>
+                    <h3 class="card-title">Advanced Python &amp; Graphics</h3>
+                    <p class="card-desc">Game development with Pygame, Tkinter GUIs, Turtle graphics &amp; modular code design.</p>
+                    <div class="card-tags"><span>Pygame</span><span>Tkinter</span><span>Turtle</span><span>Games</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Module 4 — Computer Vision -->
+                <div class="module-card" data-category="cv" data-module="4" data-keywords="computer vision cpu gpu nvidia intel razor microprocessors image modification python annotation data cv filters filter banks colour detection motion detection opencv image processing">
+                    <div class="card-icon" style="--accent:#EF4444"><i class="fas fa-eye"></i></div>
+                    <div class="card-number">04</div>
+                    <h3 class="card-title">Computer Vision</h3>
+                    <p class="card-desc">Image processing, filters, annotation, motion detection &amp; the hardware behind it all.</p>
+                    <div class="card-tags"><span>OpenCV</span><span>Filters</span><span>GPUs</span><span>Detection</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Module 5 -->
+                <div class="module-card" data-category="ai-ml" data-module="5" data-keywords="artificial intelligence machine learning deep learning intro ai ml history neural networks flux bing image creator gemini gpt chatgpt gpt-4o gpt-4o-mini gpt-o1 scribble ai image generators clip lstm">
+                    <div class="card-icon" style="--accent:#10A37F"><i class="fas fa-wand-magic-sparkles"></i></div>
+                    <div class="card-number">05</div>
+                    <h3 class="card-title">Intro to AI, ML &amp; Deep Learning</h3>
+                    <p class="card-desc">Modern AI landscape — LLMs, image generators, deep learning history (CLIP, LSTM) &amp; AI tools.</p>
+                    <div class="card-tags"><span>GPT-4o</span><span>Gemini</span><span>CLIP</span><span>LSTM</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Module 6 -->
+                <div class="module-card" data-category="rag" data-module="6" data-keywords="rag retrieval augmented generation embeddings vector databases pinecone faiss chromadb retrievers dense retrieval sparse retrieval bm25 tfidf llm prompt engineering chatbot pipeline huggingface openai sentence transformers meta llama nemotron mistral falcon">
+                    <div class="card-icon" style="--accent:#8B5CF6"><i class="fas fa-brain"></i></div>
+                    <div class="card-number">06</div>
+                    <h3 class="card-title">RAG, Chatbots &amp; LLMs</h3>
+                    <p class="card-desc">Retrieval Augmented Generation — embeddings, vector DBs, retrievers &amp; building an AI chatbot.</p>
+                    <div class="card-tags"><span>Embeddings</span><span>Vector DBs</span><span>Pipeline</span><span>Chatbot</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Module 7 -->
+                <div class="module-card" data-category="nlp" data-module="7" data-keywords="nlp natural language processing tokenization stop words stemming lemmatization pos tagging named entity recognition sentiment analysis translation multilingual text processing word frequencies">
+                    <div class="card-icon" style="--accent:#EC4899"><i class="fas fa-language"></i></div>
+                    <div class="card-number">07</div>
+                    <h3 class="card-title">Natural Language Processing</h3>
+                    <p class="card-desc">Tokenization, POS tagging, NER, sentiment analysis, stemming &amp; multilingual NLP.</p>
+                    <div class="card-tags"><span>Tokenization</span><span>NER</span><span>Sentiment</span><span>POS</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Module 8 -->
+                <div class="module-card" data-category="dl" data-module="8" data-keywords="deep learning reinforcement learning q-learning multi agent systems reward punishment agent environment state action neural network chatbots vs llms gemini flash pro report writing">
+                    <div class="card-icon" style="--accent:#F59E0B"><i class="fas fa-network-wired"></i></div>
+                    <div class="card-number">08</div>
+                    <h3 class="card-title">Deep Learning &amp; Reinforcement Learning</h3>
+                    <p class="card-desc">Multi-agent systems, Q-learning, Chatbots vs LLMs, Gemini deep dive &amp; report writing.</p>
+                    <div class="card-tags"><span>RL</span><span>Q-Learning</span><span>Multi-Agent</span><span>Gemini</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Module 9 -->
+                <div class="module-card" data-category="tools-platforms" data-module="9" data-keywords="sql database mysql select join inner left right outer create table insert primary foreign key vercel v0 lovable presenti cursor vscode code editor careers data scientist software engineer ai ml cloud aws gcp azure oracle scispace scite chatpdf consensus whimsical pubmed google scholar research academic">
+                    <div class="card-icon" style="--accent:#06B6D4"><i class="fas fa-layer-group"></i></div>
+                    <div class="card-number">09</div>
+                    <h3 class="card-title">SQL, Web Dev, Research, Careers &amp; Cloud</h3>
+                    <p class="card-desc">Databases, AI-powered tools, research platforms, tech careers &amp; cloud platforms.</p>
+                    <div class="card-tags"><span>SQL</span><span>Vercel</span><span>Cloud</span><span>Careers</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+                <!-- Module 10 -->
+                <div class="module-card" data-category="latest-ai" data-module="10" data-keywords="latest ai advancements gpt-4.5 grok claude perplexity sora runway gen-4 pika synthesia udio suno soundraw beautiful.ai gamma presenti deepseek openai google anthropic meta llama 3 gemini 2 o1 o3 reasoning agents multimodal">
+                    <div class="card-icon" style="--accent:#F97316"><i class="fas fa-bolt-lightning"></i></div>
+                    <div class="card-number">10</div>
+                    <h3 class="card-title">Latest Advancements in AI</h3>
+                    <p class="card-desc">Cutting-edge AI — reasoning models, multimodal AI, text-to-video, AI music &amp; the future.</p>
+                    <div class="card-tags"><span>GPT-4.5</span><span>Sora</span><span>DeepSeek</span><span>Agents</span></div>
+                    <button class="card-expand-btn" aria-label="View details"><span>View Details</span><i class="fas fa-arrow-right"></i></button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Module Detail Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            <div class="modal-header" id="modalHeader"></div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Timeline -->
+    <section class="timeline-section" id="timeline">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">The Journey</span>
+                <h2 class="section-title">Learning Timeline</h2>
+                <p class="section-desc">10 modules &middot; 60 classes &middot; 60+ hours of focused learning</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#0078D4"><i class="fab fa-microsoft"></i></div>
+                        <span class="timeline-date">Module 1</span>
+                        <h3>Microsoft Office Suite</h3>
+                        <p>Built the digital foundation — Excel spreadsheets with formulas &amp; charts, Word documents with professional formatting, PowerPoint presentations with transitions &amp; animations, Teams collaboration, and OneNote digital notebooks.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#3776AB"><i class="fab fa-python"></i></div>
+                        <span class="timeline-date">Module 2</span>
+                        <h3>Python Fundamentals</h3>
+                        <p>First steps into programming — installation, variables, data types (lists, sets, dictionaries, tuples), indexing, basic &amp; advanced functions, loops, classes, exception handling and file I/O.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#FFD43B"><i class="fas fa-gamepad"></i></div>
+                        <span class="timeline-date">Module 3</span>
+                        <h3>Advanced Python &amp; Graphics</h3>
+                        <p>Leveled up — modular programming, Turtle graphics, Tkinter GUI development, Pygame game development. Found the graphics quiz "easy" — a strong signal of growing confidence &amp; mastery.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#EF4444"><i class="fas fa-eye"></i></div>
+                        <span class="timeline-date">Module 4</span>
+                        <h3>Computer Vision</h3>
+                        <p>Explored CPU vs GPU hardware, NVIDIA &amp; Intel microprocessors, image manipulation in Python, data annotation, CV filters &amp; filter banks, colour detection and motion detection systems.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#10A37F"><i class="fas fa-wand-magic-sparkles"></i></div>
+                        <span class="timeline-date">Module 5</span>
+                        <h3>Intro to AI, ML &amp; Deep Learning</h3>
+                        <p>Entered the world of AI — NLP fundamentals, tokenization, sentiment analysis, NER, multi-agent systems, deep learning history from 1998 to present, CLIP vision-language and LSTM sequence models.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#8B5CF6"><i class="fas fa-brain"></i></div>
+                        <span class="timeline-date">Module 6</span>
+                        <h3>RAG, Chatbots &amp; LLMs</h3>
+                        <p>Built an AI chatbot from scratch — embeddings, vector databases (Pinecone, FAISS, ChromaDB), dense &amp; sparse retrieval, prompt engineering, temperature control and the complete RAG pipeline.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#EC4899"><i class="fas fa-language"></i></div>
+                        <span class="timeline-date">Module 7</span>
+                        <h3>Natural Language Processing</h3>
+                        <p>Comprehensive text processing — tokenization, stop words, stemming &amp; lemmatization, POS tagging, named entity recognition, sentiment analysis and multilingual NLP including translation.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#F59E0B"><i class="fas fa-network-wired"></i></div>
+                        <span class="timeline-date">Module 8</span>
+                        <h3>Deep Learning &amp; Reinforcement Learning</h3>
+                        <p>Deep dive — reinforcement learning, Q-learning (agent, environment, state, action, reward), Chatbots vs LLMs, in-depth Gemini analysis (Flash vs Pro), and academic report writing.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#06B6D4"><i class="fas fa-layer-group"></i></div>
+                        <span class="timeline-date">Module 9</span>
+                        <h3>SQL, Web Dev, Careers &amp; Cloud</h3>
+                        <p>SQL (SELECT, JOIN, CREATE TABLE, keys), Vercel V0, Lovable.dev, Presenti.ai, Cursor vs VS Code, SciSpace, Scite, ChatPDF, Consensus, PubMed, tech careers and AWS / GCP / Azure / Oracle Cloud.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-icon" style="background:#F97316"><i class="fas fa-bolt-lightning"></i></div>
+                        <span class="timeline-date">Module 10</span>
+                        <h3>Latest Advancements in AI</h3>
+                        <p>The cutting edge — GPT-4.5, Grok, Claude, Perplexity, DeepSeek, text-to-video (Sora, Runway, Pika), AI music (Suno, Udio), AI presentations (Gamma, Beautiful.ai) and the future of AI agents.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Tools Directory -->
+    <section class="tools-section" id="tools">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Quick Reference</span>
+                <h2 class="section-title">AI Tools Directory</h2>
+                <p class="section-desc">Every tool and platform we explored — with descriptions and direct links</p>
+            </div>
+            <div class="tools-filter" id="toolsFilter">
+                <button class="tool-filter-btn active" data-tool-filter="all">All Tools</button>
+                <button class="tool-filter-btn" data-tool-filter="llm">LLM Chatbots</button>
+                <button class="tool-filter-btn" data-tool-filter="image">Image Gen</button>
+                <button class="tool-filter-btn" data-tool-filter="video">Video Gen</button>
+                <button class="tool-filter-btn" data-tool-filter="music">Music Gen</button>
+                <button class="tool-filter-btn" data-tool-filter="presentation">Presentations</button>
+                <button class="tool-filter-btn" data-tool-filter="research">Research</button>
+                <button class="tool-filter-btn" data-tool-filter="dev">Dev Tools</button>
+                <button class="tool-filter-btn" data-tool-filter="cloud">Cloud</button>
+                <button class="tool-filter-btn" data-tool-filter="vector">Vector DBs</button>
+                <button class="tool-filter-btn" data-tool-filter="open-source">Open Source</button>
+            </div>
+            <div class="tools-count" id="toolsCount"></div>
+            <div class="tools-grid" id="toolsGrid">
+                <!-- LLM Chatbots -->
+                <a href="https://chat.openai.com" target="_blank" class="tool-card" data-tool-cat="llm"><div class="tool-icon"><i class="fas fa-robot"></i></div><h4>ChatGPT</h4><p class="tool-desc">OpenAI's flagship conversational AI. GPT-4o powers text, vision, code &amp; more in one interface.</p><span class="tool-type">LLM Chatbot</span></a>
+                <a href="https://gemini.google.com" target="_blank" class="tool-card" data-tool-cat="llm"><div class="tool-icon"><i class="fas fa-star"></i></div><h4>Gemini</h4><p class="tool-desc">Google's multimodal AI. Flash for speed, Pro for depth. Handles text, images, code &amp; reasoning.</p><span class="tool-type">LLM Chatbot</span></a>
+                <a href="https://claude.ai" target="_blank" class="tool-card" data-tool-cat="llm"><div class="tool-icon"><i class="fas fa-comment-dots"></i></div><h4>Claude</h4><p class="tool-desc">Anthropic's AI assistant. Excels at long documents, nuanced analysis &amp; safe, thoughtful responses.</p><span class="tool-type">LLM Chatbot</span></a>
+                <a href="https://perplexity.ai" target="_blank" class="tool-card" data-tool-cat="llm"><div class="tool-icon"><i class="fas fa-magnifying-glass"></i></div><h4>Perplexity</h4><p class="tool-desc">AI-powered search engine that answers questions with real-time web citations and sources.</p><span class="tool-type">AI Search</span></a>
+                <a href="https://grok.x.ai" target="_blank" class="tool-card" data-tool-cat="llm"><div class="tool-icon"><i class="fas fa-bolt"></i></div><h4>Grok</h4><p class="tool-desc">xAI's conversational model with real-time X (Twitter) data access and unfiltered responses.</p><span class="tool-type">LLM Chatbot</span></a>
+                <a href="https://chat.deepseek.com" target="_blank" class="tool-card" data-tool-cat="llm"><div class="tool-icon"><i class="fas fa-microchip"></i></div><h4>DeepSeek</h4><p class="tool-desc">Chinese open-source AI lab. DeepSeek-R1 rivals top models at a fraction of the cost.</p><span class="tool-type">LLM Chatbot</span></a>
+                <a href="https://copilot.microsoft.com" target="_blank" class="tool-card" data-tool-cat="llm"><div class="tool-icon"><i class="fab fa-microsoft"></i></div><h4>Microsoft Copilot</h4><p class="tool-desc">Microsoft's AI assistant built into Windows, Edge &amp; Office 365 with GPT-4 and DALL-E 3.</p><span class="tool-type">AI Assistant</span></a>
+
+                <!-- Image Gen -->
+                <a href="https://flux1.ai" target="_blank" class="tool-card" data-tool-cat="image"><div class="tool-icon"><i class="fas fa-image"></i></div><h4>Flux-1</h4><p class="tool-desc">BlackForestLabs' text-to-image model. Pro, Dev &amp; Schnell variants supporting up to 2MP resolution.</p><span class="tool-type">Text-to-Image</span></a>
+                <a href="https://www.bing.com/images/create" target="_blank" class="tool-card" data-tool-cat="image"><div class="tool-icon"><i class="fas fa-wand-magic-sparkles"></i></div><h4>Bing Image Creator</h4><p class="tool-desc">Microsoft's DALL-E 3 powered image generator. Free with a Microsoft account, high quality outputs.</p><span class="tool-type">Text-to-Image</span></a>
+                <a href="https://scribblediffusion.com" target="_blank" class="tool-card" data-tool-cat="image"><div class="tool-icon"><i class="fas fa-pencil"></i></div><h4>Scribble Diffusion</h4><p class="tool-desc">Draw a rough sketch, describe it and AI turns it into a polished, refined image instantly.</p><span class="tool-type">Sketch-to-Image</span></a>
+                <a href="https://www.midjourney.com" target="_blank" class="tool-card" data-tool-cat="image"><div class="tool-icon"><i class="fas fa-palette"></i></div><h4>Midjourney</h4><p class="tool-desc">Industry-leading AI art generator known for stunning, artistic and photorealistic image outputs.</p><span class="tool-type">Text-to-Image</span></a>
+                <a href="https://openai.com/dall-e-3" target="_blank" class="tool-card" data-tool-cat="image"><div class="tool-icon"><i class="fas fa-paintbrush"></i></div><h4>DALL-E 3</h4><p class="tool-desc">OpenAI's latest image model. Understands nuanced prompts and follows text instructions precisely.</p><span class="tool-type">Text-to-Image</span></a>
+                <a href="https://ideogram.ai" target="_blank" class="tool-card" data-tool-cat="image"><div class="tool-icon"><i class="fas fa-font"></i></div><h4>Ideogram</h4><p class="tool-desc">AI image generator that excels at rendering legible text within images — great for logos &amp; posters.</p><span class="tool-type">Text-to-Image</span></a>
+
+                <!-- Video Gen -->
+                <a href="https://openai.com/sora" target="_blank" class="tool-card" data-tool-cat="video"><div class="tool-icon"><i class="fas fa-video"></i></div><h4>Sora</h4><p class="tool-desc">OpenAI's text-to-video model. Generates realistic, high-definition video clips from text prompts.</p><span class="tool-type">Text-to-Video</span></a>
+                <a href="https://runwayml.com" target="_blank" class="tool-card" data-tool-cat="video"><div class="tool-icon"><i class="fas fa-film"></i></div><h4>Runway Gen-4</h4><p class="tool-desc">Professional creative AI suite for filmmakers. Gen-4.5 generates, edits &amp; transforms video.</p><span class="tool-type">Text-to-Video</span></a>
+                <a href="https://pika.art" target="_blank" class="tool-card" data-tool-cat="video"><div class="tool-icon"><i class="fas fa-clapperboard"></i></div><h4>Pika</h4><p class="tool-desc">AI video platform — create and edit videos with simple text. Lip sync &amp; effects built in.</p><span class="tool-type">Text-to-Video</span></a>
+                <a href="https://www.synthesia.io" target="_blank" class="tool-card" data-tool-cat="video"><div class="tool-icon"><i class="fas fa-user-tie"></i></div><h4>Synthesia</h4><p class="tool-desc">AI avatar video platform. 240+ avatars speak 160+ languages. #1 rated for training videos.</p><span class="tool-type">AI Avatar Video</span></a>
+                <a href="https://hailuoai.video" target="_blank" class="tool-card" data-tool-cat="video"><div class="tool-icon"><i class="fas fa-play-circle"></i></div><h4>Hailuo AI</h4><p class="tool-desc">MiniMax's video generation model. Creates fluid, consistent video from text and images.</p><span class="tool-type">Text-to-Video</span></a>
+                <a href="https://klingai.com" target="_blank" class="tool-card" data-tool-cat="video"><div class="tool-icon"><i class="fas fa-fire"></i></div><h4>Kling AI</h4><p class="tool-desc">Kuaishou's text-to-video model rivaling Sora. Impressive motion quality and visual consistency.</p><span class="tool-type">Text-to-Video</span></a>
+
+                <!-- Music Gen -->
+                <a href="https://suno.com" target="_blank" class="tool-card" data-tool-cat="music"><div class="tool-icon"><i class="fas fa-music"></i></div><h4>Suno</h4><p class="tool-desc">Generate full songs with vocals, lyrics &amp; instruments from a text prompt. Anyone can make music.</p><span class="tool-type">Text-to-Music</span></a>
+                <a href="https://www.udio.com" target="_blank" class="tool-card" data-tool-cat="music"><div class="tool-icon"><i class="fas fa-headphones"></i></div><h4>Udio</h4><p class="tool-desc">Create any song by describing it. From Grammy producers to hobbyists, Udio powers music creation.</p><span class="tool-type">Text-to-Music</span></a>
+                <a href="https://soundraw.io" target="_blank" class="tool-card" data-tool-cat="music"><div class="tool-icon"><i class="fas fa-sliders"></i></div><h4>SOUNDRAW</h4><p class="tool-desc">100% copyright-safe AI music. Mix genres, customize energy, keep royalties forever. From $5.99/mo.</p><span class="tool-type">AI Music</span></a>
+
+                <!-- Presentations -->
+                <a href="https://presenti.ai" target="_blank" class="tool-card" data-tool-cat="presentation"><div class="tool-icon"><i class="fas fa-tv"></i></div><h4>Presenti.ai</h4><p class="tool-desc">AI presentation maker — turns text, PDFs, Word docs &amp; mind maps into polished slide decks.</p><span class="tool-type">AI Presentations</span></a>
+                <a href="https://gamma.app" target="_blank" class="tool-card" data-tool-cat="presentation"><div class="tool-icon"><i class="fas fa-wand-sparkles"></i></div><h4>Gamma</h4><p class="tool-desc">50M+ users. AI creates presentations, websites &amp; documents with 20+ models and 100+ themes.</p><span class="tool-type">AI Presentations</span></a>
+                <a href="https://www.beautiful.ai" target="_blank" class="tool-card" data-tool-cat="presentation"><div class="tool-icon"><i class="fas fa-gem"></i></div><h4>Beautiful.ai</h4><p class="tool-desc">Smart Slides auto-design layouts, spacing &amp; colors. Prompt to professional deck in seconds.</p><span class="tool-type">AI Presentations</span></a>
+
+                <!-- Research -->
+                <a href="https://scispace.com" target="_blank" class="tool-card" data-tool-cat="research"><div class="tool-icon"><i class="fas fa-flask"></i></div><h4>SciSpace</h4><p class="tool-desc">AI research assistant for literature reviews, manuscript drafting, data extraction &amp; citations.</p><span class="tool-type">Research AI</span></a>
+                <a href="https://scite.ai" target="_blank" class="tool-card" data-tool-cat="research"><div class="tool-icon"><i class="fas fa-check-double"></i></div><h4>Scite</h4><p class="tool-desc">Smart Citations show if papers support or contradict claims. 1.5B+ citations across 200M+ sources.</p><span class="tool-type">Smart Citations</span></a>
+                <a href="https://chatpdf.com" target="_blank" class="tool-card" data-tool-cat="research"><div class="tool-icon"><i class="fas fa-file-pdf"></i></div><h4>ChatPDF</h4><p class="tool-desc">Upload any PDF and chat with it. Summarize, question &amp; analyze research papers. 10M+ users.</p><span class="tool-type">PDF Chat AI</span></a>
+                <a href="https://consensus.app" target="_blank" class="tool-card" data-tool-cat="research"><div class="tool-icon"><i class="fas fa-scale-balanced"></i></div><h4>Consensus</h4><p class="tool-desc">Search 250M+ research papers. Consensus Meter shows where the literature agrees or disagrees.</p><span class="tool-type">Research Search</span></a>
+                <a href="https://whimsical.com" target="_blank" class="tool-card" data-tool-cat="research"><div class="tool-icon"><i class="fas fa-sitemap"></i></div><h4>Whimsical</h4><p class="tool-desc">Flowcharts, wireframes, mind maps &amp; docs on a real-time multiplayer collaborative whiteboard.</p><span class="tool-type">Diagrams &amp; Maps</span></a>
+                <a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" class="tool-card" data-tool-cat="research"><div class="tool-icon"><i class="fas fa-book-medical"></i></div><h4>PubMed</h4><p class="tool-desc">NIH's free search engine for 36M+ citations in biomedical and life science literature.</p><span class="tool-type">Medical Research</span></a>
+                <a href="https://scholar.google.com" target="_blank" class="tool-card" data-tool-cat="research"><div class="tool-icon"><i class="fas fa-graduation-cap"></i></div><h4>Google Scholar</h4><p class="tool-desc">Freely accessible search engine indexing scholarly articles, theses, books &amp; conference papers.</p><span class="tool-type">Academic Search</span></a>
+
+                <!-- Dev Tools -->
+                <a href="https://code.visualstudio.com" target="_blank" class="tool-card" data-tool-cat="dev"><div class="tool-icon"><i class="fas fa-laptop-code"></i></div><h4>VS Code</h4><p class="tool-desc">Microsoft's free, extensible code editor. The world's most popular IDE with 1000s of extensions.</p><span class="tool-type">Code Editor</span></a>
+                <a href="https://cursor.sh" target="_blank" class="tool-card" data-tool-cat="dev"><div class="tool-icon"><i class="fas fa-terminal"></i></div><h4>Cursor</h4><p class="tool-desc">AI-native code editor. Built-in chat, auto-complete &amp; codebase understanding powered by AI.</p><span class="tool-type">AI Code Editor</span></a>
+                <a href="https://v0.dev" target="_blank" class="tool-card" data-tool-cat="dev"><div class="tool-icon"><i class="fas fa-code"></i></div><h4>Vercel V0</h4><p class="tool-desc">AI-driven frontend scaffolding. Describe a UI and get production-ready React/Next.js code.</p><span class="tool-type">AI Frontend</span></a>
+                <a href="https://lovable.dev" target="_blank" class="tool-card" data-tool-cat="dev"><div class="tool-icon"><i class="fas fa-heart"></i></div><h4>Lovable.dev</h4><p class="tool-desc">Full-stack AI app builder. Describe what you want in plain English and get a working app.</p><span class="tool-type">AI App Builder</span></a>
+                <a href="https://github.com/copilot" target="_blank" class="tool-card" data-tool-cat="dev"><div class="tool-icon"><i class="fab fa-github"></i></div><h4>GitHub Copilot</h4><p class="tool-desc">AI pair programmer by GitHub &amp; OpenAI. Auto-completes code, writes functions, explains bugs.</p><span class="tool-type">AI Coding</span></a>
+                <a href="https://replit.com" target="_blank" class="tool-card" data-tool-cat="dev"><div class="tool-icon"><i class="fas fa-play"></i></div><h4>Replit</h4><p class="tool-desc">Browser-based IDE with built-in AI. Code, run, deploy &amp; collaborate in 50+ languages instantly.</p><span class="tool-type">Cloud IDE</span></a>
+
+                <!-- Cloud -->
+                <a href="https://aws.amazon.com" target="_blank" class="tool-card" data-tool-cat="cloud"><div class="tool-icon"><i class="fab fa-aws"></i></div><h4>AWS</h4><p class="tool-desc">Amazon Web Services — the world's largest cloud. 200+ services for compute, storage, AI &amp; more.</p><span class="tool-type">Cloud Platform</span></a>
+                <a href="https://cloud.google.com" target="_blank" class="tool-card" data-tool-cat="cloud"><div class="tool-icon"><i class="fab fa-google"></i></div><h4>Google Cloud</h4><p class="tool-desc">Leading in AI/ML with Vertex AI, BigQuery analytics &amp; Kubernetes. Powers YouTube &amp; Gmail.</p><span class="tool-type">Cloud Platform</span></a>
+                <a href="https://azure.microsoft.com" target="_blank" class="tool-card" data-tool-cat="cloud"><div class="tool-icon"><i class="fab fa-microsoft"></i></div><h4>Microsoft Azure</h4><p class="tool-desc">Deep enterprise integration with Office 365, OpenAI partnership &amp; 60+ global data regions.</p><span class="tool-type">Cloud Platform</span></a>
+                <a href="https://cloud.oracle.com" target="_blank" class="tool-card" data-tool-cat="cloud"><div class="tool-icon"><i class="fas fa-database"></i></div><h4>Oracle Cloud</h4><p class="tool-desc">Strong in databases &amp; enterprise apps. Autonomous database technology and competitive pricing.</p><span class="tool-type">Cloud Platform</span></a>
+
+                <!-- Vector DBs -->
+                <a href="https://pinecone.io" target="_blank" class="tool-card" data-tool-cat="vector"><div class="tool-icon"><i class="fas fa-tree"></i></div><h4>Pinecone</h4><p class="tool-desc">Fully managed vector database built for AI. Lightning-fast similarity search at any scale.</p><span class="tool-type">Vector Database</span></a>
+                <a href="https://trychroma.com" target="_blank" class="tool-card" data-tool-cat="vector"><div class="tool-icon"><i class="fas fa-circle-half-stroke"></i></div><h4>ChromaDB</h4><p class="tool-desc">Open-source embedding database. Simple API, runs locally, integrates easily with LLM pipelines.</p><span class="tool-type">Vector Database</span></a>
+                <a href="https://github.com/facebookresearch/faiss" target="_blank" class="tool-card" data-tool-cat="vector"><div class="tool-icon"><i class="fab fa-facebook"></i></div><h4>FAISS</h4><p class="tool-desc">Facebook's billion-scale similarity search library. GPU-accelerated nearest neighbor lookup.</p><span class="tool-type">Vector Library</span></a>
+
+                <!-- Open Source -->
+                <a href="https://huggingface.co" target="_blank" class="tool-card" data-tool-cat="open-source"><div class="tool-icon"><i class="fas fa-face-smile"></i></div><h4>HuggingFace</h4><p class="tool-desc">The GitHub of ML. 500K+ models, datasets &amp; spaces for the open-source AI community.</p><span class="tool-type">ML Models Hub</span></a>
+                <a href="https://llama.meta.com" target="_blank" class="tool-card" data-tool-cat="open-source"><div class="tool-icon"><i class="fab fa-meta"></i></div><h4>LLaMA 3.1</h4><p class="tool-desc">Meta's open-source LLM family. 70B parameter model rivaling proprietary systems, free to use.</p><span class="tool-type">Open-Source LLM</span></a>
+                <a href="https://mistral.ai" target="_blank" class="tool-card" data-tool-cat="open-source"><div class="tool-icon"><i class="fas fa-wind"></i></div><h4>Mistral</h4><p class="tool-desc">French AI lab's efficient open-source models. Mistral-7B punches far above its weight class.</p><span class="tool-type">Open-Source LLM</span></a>
+                <a href="https://build.nvidia.com" target="_blank" class="tool-card" data-tool-cat="open-source"><div class="tool-icon"><i class="fas fa-microchip"></i></div><h4>NVIDIA Nemotron</h4><p class="tool-desc">NVIDIA's optimized LLaMA variant. nemotron-70b-instruct fine-tuned for instruction following.</p><span class="tool-type">Enterprise LLM</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="achievements-section" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Milestones</span>
+                <h2 class="section-title">Achievements &amp; Progress</h2>
+                <p class="section-desc">Key milestones reached along this incredible journey</p>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card gold">
+                    <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+                    <h4>9 Quizzes Passed — 70%+ Aggregate</h4>
+                    <p>Successfully passed all 9 module quizzes. On the comprehensive exam, Alia scored 57/70 and Sahar scored 61/70 — demonstrating consistent, strong performance.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fas fa-robot"></i></div>
+                    <h4>Built an AI Chatbot from Scratch</h4>
+                    <p>Designed a complete RAG-based chatbot — from data preparation and vector store creation to retriever implementation, LLM connection and building the chat interface.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fas fa-gamepad"></i></div>
+                    <h4>Game Development with Python</h4>
+                    <p>Created interactive games using Pygame, built GUI applications with Tkinter, and designed visual art with Turtle. Found the graphics quiz "easy" — a signal of confidence.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fas fa-brain"></i></div>
+                    <h4>University-Level Understanding of LLMs</h4>
+                    <p>Can explain how ChatGPT works under the hood, differentiate chatbots vs LLMs, compare architectures of Gemini, Claude, Grok &amp; GPT, and understand embeddings &amp; attention.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fas fa-database"></i></div>
+                    <h4>SQL Proficiency &amp; Database Design</h4>
+                    <p>From zero to writing complex JOINs, creating tables with primary/foreign keys, understanding relationship schemas, and designing conceptual, logical &amp; physical models.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fas fa-flask"></i></div>
+                    <h4>Independent Research Skills</h4>
+                    <p>Mastered AI-powered research tools — SciSpace, Scite, ChatPDF, Consensus &amp; Google Scholar. Can conduct independent literature reviews and evaluate academic papers.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fas fa-eye"></i></div>
+                    <h4>Computer Vision &amp; Image Processing</h4>
+                    <p>Modify images in Python, apply CV filters &amp; filter banks, build colour detection and motion detection systems, and annotate data for machine learning pipelines.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fas fa-cloud"></i></div>
+                    <h4>Cloud &amp; Career Readiness</h4>
+                    <p>Understand differences between AWS, GCP, Azure &amp; Oracle Cloud. Can articulate career paths in Data Science, Software Engineering, AI/ML Engineering.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon"><i class="fas fa-language"></i></div>
+                    <h4>NLP &amp; Deep Learning Mastery</h4>
+                    <p>From tokenization and sentiment analysis to CLIP, LSTM, reinforcement learning and Q-learning. Built a solid mental model of how AI systems understand language.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo"><i class="fas fa-rocket"></i><span>Learning Journey</span></div>
+                <p class="footer-text">A complete archive of everything learned — 10 modules, 60 classes, 60 hours.<br>Built with pride for <strong>Alia &amp; Sahar</strong>.</p>
+                <div class="footer-quote">
+                    <i class="fas fa-quote-left"></i>
+                    <p>"They now understand not just how to use tools, but also where they fit into the bigger picture of technology and careers."</p>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Learning Journey. Designed as the Final Class Project.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

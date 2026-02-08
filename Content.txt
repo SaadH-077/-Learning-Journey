@@ -1,0 +1,263 @@
+1) Microsoft Excel
+
+What You'll Learn :
+- You will learn how to create a spreadsheet, work with formulas and functions, make your spreadsheets look professional, and print a spreadsheet.
+- How to manage worksheets, workbooks, tables table data, data cells and ranges, and charts
+- How to perform operations by using formulas and functions
+
+2) Microsoft Word
+
+What You'll Learn :
+- How to create and maintain professional-looking reports, multi-column newsletters, résumés, and business correspondence.
+- How to manage documents and document collaboration
+- How to insert and format text and graphic elements
+- How to manage tables and lists
+
+3) Microsoft Powerpoint
+
+What You'll Learn :
+- How to create, save, and present a basic presentation; apply the basics of formatting; and add multimedia to a presentation
+- How to manage slides and presentations
+- How to apply transitions and animations
+- How to insert elements into a presentation and informative content to your Microsoft PowerPoint presentation.
+- Make your presentation more engaging in Microsoft PowerPoint.
+- Use transitions to improve your Microsoft PowerPoint presentation.
+
+4) Microsoft Teams
+
+What You'll Learn :
+- Learn the basic layout of Microsoft Teams.
+- Get a grasp of Teamsite and channel creation.
+- Setting up calendars and using the chat function.
+
+5) Microsoft OneNote 
+
+What You'll Learn :
+- Create a free Microsoft 365 account 
+- Explore sections and pages in OneNote
+- Share created notes with others
+
+So that wraps up the first module of python Programming(6 Classes), This is the list of what was covered: 
+
+1. Python
+- Installation 
+- Data Types 
+- Variables 
+- lists 
+- Sets 
+- dictionaries 
+- tuples 
+- indexing 
+- basic Functions 
+- Advanced functions 
+- loops 
+- Classes 
+- Exception Handling 
+- File Handling 
+
+2. AI Application
+- Flux-1 
+- Bing Image Creator 
+- Gemini
+- GPT Models (4o,4o-Mini)
+- GPT o1 Preview 
+
+Quizzes Conducted: 2
+
+So that wraps up the 3rd module of python Programming(6 Classes), This is the list of what was covered: 
+
+1. Python
+- Modular Programming 
+- Advanced Functions 
+- Basic Game Development With Python Functions
+- Turtle Graphics
+- Tkinter Graphics 
+- Pygame Graphics
+- Pygame Game Development in python 
+- Quiz on Python Graphics (They found it easy) Which is good as it snows progress 
+- Nvidea , Intel and AMD Microprocessors 
+- Nvidea GPUs
+- Nvidea Microchips in AI 
+
+2. Applications
+- GPT 4o Web Citation Tool
+- GPT 4o Picture Editor Tool 
+- GPT 4o With Canvas 
+- GPT o1 Preview 
+- Meta-llama-3.1-70B-Instruct 
+- Nvidea/llama-3.1-nemotron-70b-instruct
+
+Quizzes Conducted: 1
+
+Topics Covered in the RAG Module
+1️⃣ Embeddings
+- What are embeddings?
+- Why are embeddings needed?
+- Generating embeddings using: HuggingFace (HuggingFaceEmbeddings), OpenAI (text-embedding-ada-002), Sentence Transformers
+2️⃣ Vector Databases
+- Introduction to Vector Databases
+- Why use Vector DBs?
+- Popular Vector Databases: Pinecone ,FAISS, ChromaDB
+- Storing and Searching Vectors
+3️⃣ Retrievers
+- What is a Retriever?
+- Types of Retrieval: Dense Retrieval, Sparse Retrieval (BM25, TF-IDF)
+- Implementing a Retriever in RAG
+4️⃣ Large Language Models (LLMs)
+- Role of LLMs in RAG
+- Connecting LLMs with Retrieval
+- LLMs Used: GPT Models, Mistral-7B, Falcon-7B (requires access)
+- Prompt Engineering
+- Temperature and Response Control
+5️⃣ RAG Pipeline
+- Step-by-step breakdown of RAG
+- How documents are retrieved and used
+- RAG vs Traditional Chatbots
+6️⃣ AI Chatbot Project
+- Data Preparation (University PDFs)
+- Creating a Vector Store
+- Implementing a Retriever
+- Connecting to an LLM
+- Building a Chat Interface
+
+Here’s a quick summary of what we’ve covered so far:
+
+Class 1:
+– What is NLP?
+– Text Processing Basics
+– Tokenization (English & Multilingual)
+– Stop Words & Word Frequencies
+– Stemming and Lemmatization
+– Parts of Speech Tagging
+– Named Entity Recognition
+– Sentiment Analysis
+– Translation & Multilingual NLP
+
+Class 2:
+– What are Multi-Agent Systems and their applications
+
+Class 3:
+– What is Reinforcement Learning
+– Q-Learning and how AI learns from reward and punishment
+– Key Concepts: Agent, Environment, State, Action, Reward
+
+Class 4:
+– Introduction to modern AI LLMs: Grok, Gemini, GPT-4.5, Claude, Perplexity
+
+Class 5:
+– A brief history of Deep Learning (from 1998 to now)
+– AI tools like Scribble AI, free image generators, and educational websites
+
+Class 6:
+– Deep Learning Applications: CLIP (vision-language model) and LSTM (sequence learning)
+
+Despite their age, I’m genuinely happy to see how well they’ve progressed. They’re now familiar with the terminology and are able to identify concepts accurately and relate them to past lessons. It’s clear they’ve started building a solid mental model of how these AI systems work.
+
+You’re welcome to ask them things like:
+– “What does a CLIP model do?”
+– “How does an LSTM work?”
+– “Which AI websites can help with your schoolwork?”
+– “How does ChatGPT actually work?”
+They'll have a clear and thoughtful answer!
+
+Just wanted to share a quick update — we’ve now successfully completed another 6 AI classes, and both kids continue to perform really well. They’ve been engaging actively, even as we dive deeper into more technical topics.
+
+Here’s a quick recap of what we covered in this round:
+
+Class 1
+– Recap & Testing on previous 3 modules
+– Alia scored 57/70 and Sahar scored 61/70 — very encouraging progress!
+
+Class 2
+– Quiz discussion
+– Deep dive into the difference between Chatbots and Large Language Models (LLMs)
+
+Class 3
+– Detailed breakdown of Gemini
+ • Overview of its models
+ • Gemini 2.5 Flash vs. Pro
+– Mini report-writing activity based on what they learned
+
+Class 4
+– Introduction to academic/research tools:
+ • SciSpace, Scite, ChatPDF, Jeeni, Consensus, Whimsical
+– Research skills: how to conduct independent literature reviews
+– Platforms introduced: PubMed & Google Scholar
+
+Class 5
+– Introduction to Databases & SQL
+ • Conceptual, Logical, and Physical Models
+ • Basic SQL Statements: SELECT, FROM, WHERE, ORDER BY
+
+Class 6
+– SQL Continued
+ • Types of JOINS: Inner, Left, Right, Outer
+ • Creating Tables, Inserting Values
+ • Primary and Foreign Keys
+
+I'm genuinely pleased with how both Alia and Sahar are progressing. They not only understand the terminology but are now starting to apply concepts independently — whether it’s understanding how Gemini works or using research tools effectively.
+
+Feel free to ask them questions like:
+– “How is Gemini different from ChatGPT?”
+– “What does a JOIN do in SQL?”
+– “Which tool can help you summarize a research paper for academic Use?”
+– “How do you create a table and insert values in SQL?”
+
+We’ve now successfully completed another 6 weeks of classes with Alia and Sahar, and I’m very pleased with how consistently they’ve been engaging and building on their knowledge. They’re showing real curiosity and are now making stronger connections between technical tools and real-world applications.
+
+Here’s a quick recap of what we covered in this round:
+
+Week 1 – Databases & SQL
+
+- Fundamentals of Database Design
+- Introduction to MySQL
+- Relationship schemas and why they matter
+- Writing basic SQL queries (SELECT, WHERE, ORDER BY, etc.)
+
+Week 2 – Vercel V0
+
+- Understanding what Vercel is and how it simplifies deployment
+- How developers use Vercel V0 for AI-driven frontend scaffolding
+
+Week 3 – AI-Powered Tools for Creativity & Productivity
+
+- Lovable.dev: how AI helps in app creation
+- Presenti.ai: generating presentations using AI
+
+Week 4 – Code Editors vs Code Assistants
+
+- Exploring Cursor and VS Code
+- What a code editor does vs. what a code assistant adds
+- Practical differences between writing code and getting AI-powered coding help
+
+Week 5 – Careers in Tech
+
+- Overview of major roles: Data Scientist, Software Engineer, AI/ML Engineer, etc.
+- Skills and pathways for each career
+- Matching interests to potential career tracks
+
+Week 6 – Cloud Platforms
+
+- What the cloud is and why it’s used
+- Differences between on-premise vs. cloud
+- Overview of major platforms: AWS, Google Cloud, Azure, and Oracle Cloud
+
+I’m genuinely impressed with how quickly both Alia and Sahar grasp new topics. They now understand not just how to use tools, but also where they fit into the bigger picture of technology and careers.
+
+You can ask them questions like:
+
+- “What’s the difference between a code editor and a code assistant?”
+- “How is AWS different from Azure or GCP?”
+- “What does a relationship schema in databases represent?”
+- “What career paths exist for someone interested in AI?”
+
+Module 4:
+- CPU vs GPUs 
+- Nvidia , Intel and Razor Microprocessors 
+- What is computer Vision? 
+- Modifying Images in Python 
+- Annotation of Data 
+- CV Filters and Filter Banks 
+- Colour Detection Filters 
+- Motion detection Filter 
+- Quiz
